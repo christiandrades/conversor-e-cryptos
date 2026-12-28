@@ -2,7 +2,7 @@
 
 Conversor de moedas e cotações de criptomoedas em tempo real, desenvolvido com HTML, CSS e JavaScript puro.
 
-**[Acessar a aplicação](https://christiandrades.github.io/conversor-peso-real)**
+**[Acessar a aplicação](https://christiandrades.github.io/conversor-e-cryptos/)**
 
 ---
 
@@ -25,8 +25,8 @@ Conversor de moedas e cotações de criptomoedas em tempo real, desenvolvido com
 **Localmente:**
 
 ```bash
-git clone https://github.com/christiandrades/conversor-peso-real.git
-cd conversor-peso-real
+git clone https://github.com/christiandrades/conversor-e-cryptos.git
+cd conversor-e-cryptos
 ```
 
 Abra o `index.html` direto no navegador ou rode um servidor local:
