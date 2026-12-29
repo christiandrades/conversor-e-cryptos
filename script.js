@@ -147,6 +147,8 @@ function trocarMoedas() {
   const de = document.getElementById('fromCurrency');
   const para = document.getElementById('toCurrency');
   [de.value, para.value] = [para.value, de.value];
+  document.getElementById('result').textContent = '';
+  document.getElementById('rate-info').textContent = '';
 }
 
 function init() {

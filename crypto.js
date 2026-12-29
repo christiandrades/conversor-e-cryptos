@@ -8,7 +8,7 @@ const CRYPTOS = [
   { id: 'usd-coin',    name: 'USD Coin',  symbol: 'USDC', badge: '$'  },
   { id: 'cardano',     name: 'Cardano',   symbol: 'ADA',  badge: '₳'  },
   { id: 'dogecoin',    name: 'Dogecoin',  symbol: 'DOGE', badge: 'Ð'  },
-  { id: 'toncoin',     name: 'Toncoin',   symbol: 'TON',  badge: '💎' },
+  { id: 'the-open-network', name: 'Toncoin',   symbol: 'TON',  badge: '💎' },
 ];
 
 const REFRESH_MS = 30000;
